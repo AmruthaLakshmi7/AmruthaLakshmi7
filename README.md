@@ -105,13 +105,19 @@ Web-based fitness tracking application.
 
 ## Let's Connect
 
-I'm always interested in learning, collaborating and building meaningful projects.
+## 🤝 Let's Connect
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)](https://github.com/AmruthaLakshmi7)
+I'm always open to connecting with people, learning new technologies and collaborating on interesting projects.
 
-<div align="center">
+<p align="center">
+  <a href="https://www.linkedin.com/in/amrutha-lakshmi-h-k-003ba9348/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin"/>
+  </a>
+  <a href="https://github.com/AmruthaLakshmi7">
+    <img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github"/>
+  </a>
+</p>
 
-*"Curiosity drives innovation. Consistency builds expertise."*
 
 </div>
 
