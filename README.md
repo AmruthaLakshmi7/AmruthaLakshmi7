@@ -105,7 +105,6 @@ Web-based fitness tracking application.
 
 ## Let's Connect
 
-## 🤝 Let's Connect
 
 I'm always open to connecting with people, learning new technologies and collaborating on interesting projects.
 
