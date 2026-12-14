@@ -1,6 +1,6 @@
 
 <p align="center">
-  <img src="github-banner.png" width="100%" alt="Amrutha Lakshmi HK - Developer Portfolio Banner"/>
+  <img src="Neon Tech GitHub Profile Banner.png" width="100%" alt="Amrutha Lakshmi HK - Developer Portfolio Banner"/>
 </p>
 
 <div align="center">
